@@ -8,7 +8,7 @@ body:
   type: json
   content: |-
     {
-      "vehicle": "{{vehicleID}}",
+      "vehicle": "1002",
       "driver": "{{driverID}}"
     }
 auth:
