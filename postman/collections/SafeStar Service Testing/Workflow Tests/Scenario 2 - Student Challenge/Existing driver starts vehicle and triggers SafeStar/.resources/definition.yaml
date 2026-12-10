@@ -6,4 +6,4 @@ scripts:
       pm.test("Status code is 200", function () {
           pm.response.to.have.status(200);
       });
-order: 2000
+order: 5000
